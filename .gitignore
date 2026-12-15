@@ -1,0 +1,16 @@
+# Python & Virtual Env
+__pycache__/
+*.py[cod]
+.build_venv/
+venv/
+.venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+app_256.png
+
+# Runtime user settings
+settings.json
+*.log
